@@ -1,7 +1,9 @@
-* forcrowd.org
- * tax + kvk no
- * google maps - js?key=AIzaSyBVmI_x-nhm_-JYCT61JsWi-JH2ncjOQoM&callback=initMap:37 Google Maps API error: RefererNotAllowedMapError https://developers.google.com/maps/documentation/javascript/error-messages#referer-not-allowed-map-error
-Your site URL to be authorized: http://www.forcrowd.org/
- * If there notes somewhere else, merge them!
+[[_Internal]]
 
- * We are trying to create alternative to capitalist organizations. help us experiment!
+* Four seasons logo?
+* Why not replace the boss with the people... nonprofit
+* We are trying to create alternative to capitalist organizations. help us experiment!
+* Move google maps & analytics api keys to appSettings.js?
+* Use npm?
+* Replace skyp forms, since it doesn't have open source license?
+http://codecanyon.net/item/sky-forms-pro/5414510
