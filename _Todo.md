@@ -1,5 +1,8 @@
 [[_Internal]]
 
+* GODADDY?
+* Smartasp.net email forwarding? contact@forcrowd.org delete on forward disabled
+
 * Open/public intel service + ted
 * TedTalksDB https://www.ted.com/talks/quick-list?page=1
 
