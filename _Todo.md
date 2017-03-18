@@ -14,21 +14,6 @@
 * Replace sky forms, since it doesn't have open source license?
 http://codecanyon.net/item/sky-forms-pro/5414510
 
-https://www.f6s.com/jobs/20894/direct-servicess.r.o/frontend-developer-angularjs2-remote
-https://www.f6s.com/jobs/16455/globalm/angular-js-developer-remote
-
----
-https://twitter.com/hashtag/Connect2Effect?src=hash
-
-https://www.f6s.com/connect2effect-lisbon/connections
-https://sustainabledevelopment.un.org/sdg9
-
-https://www.f6s.com/connect2effect-london/connections
-https://sustainabledevelopment.un.org/sdg10
-
-https://www.f6s.com/influxtrustglobalhackathon-geneva/connections
-https://sustainabledevelopment.un.org/sdg12
-
 ---
 Emotion based economy | Fact-based economy
 
