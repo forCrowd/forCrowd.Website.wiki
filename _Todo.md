@@ -1,9 +1,23 @@
 [[_Internal]]
 
+* number (avg | max | min) | colors (max | min) | directions | letters + logo
+http://trycolors.com/game/
+
+* interactive tv with a client?
+
+* first android app | & with c# | visual studio | angular
+
+* Open/public intel service
+
+* TedTalksDB https://www.ted.com/talks/quick-list?page=1
+
+---
+
+* One of the perks that your mother works at a computer shop..
+
 * Smartasp.net email forwarding? contact@forcrowd.org delete on forward disabled
 
-* Open/public intel service + ted
-* TedTalksDB https://www.ted.com/talks/quick-list?page=1
+---
 
 * Four seasons logo?
 * Why not replace the boss with the people... nonprofit
