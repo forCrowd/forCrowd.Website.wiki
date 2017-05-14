@@ -11,6 +11,8 @@ http://trycolors.com/game/
 
 * TedTalksDB https://www.ted.com/talks/quick-list?page=1
 
+* Instructables + Esp8266
+
 ---
 
 * One of the perks that your mother works at a computer shop..
