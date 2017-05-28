@@ -1,5 +1,13 @@
 [[_Internal]]
 
+* signalr?
+
+* Open collective pool
+
+* online chat room for the website!
+
+* lottery?
+
 * number (avg | max | min) | colors (max | min) | directions | letters + logo
 http://trycolors.com/game/
 
