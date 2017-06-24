@@ -2,7 +2,10 @@
 
 * signalr?
 
+* Twitter deal breaker
+
 * Open collective pool
+Each registration will increase the size 1 euro etc
 
 * online chat room for the website!
 
