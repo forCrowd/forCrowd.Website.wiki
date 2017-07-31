@@ -11,6 +11,8 @@ Each registration will increase the size 1 euro etc
 
 * lottery?
 
+* public calendar? register any event..
+
 * number (avg | max | min) | colors (max | min) | directions | letters + logo
 http://trycolors.com/game/
 
