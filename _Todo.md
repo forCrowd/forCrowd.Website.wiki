@@ -2,14 +2,18 @@
 
 * signalr?
 
-* Twitter deal breaker
+* Twitter deal breaker - cut long messages into smaller ones?
 
 * Open collective pool
+Every week put some money, but raise the bar and then distribute once in a while
+Match donations
 Each registration will increase the size 1 euro etc
 
 * online chat room for the website!
 
-* lottery?
+* Get me a new password api !!!
+
+* lottery? online bingo!
 
 * public calendar? register any event..
 
@@ -20,7 +24,8 @@ http://trycolors.com/game/
 
 * first android app | & with c# | visual studio | angular
 
-* Open/public intel service
+* Open/public intel service - backbone.forcrowd.org
+* history of you - history.forcrowd.org/coni2k/ted
 
 * TedTalksDB https://www.ted.com/talks/quick-list?page=1
 
