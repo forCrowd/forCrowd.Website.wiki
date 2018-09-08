@@ -6,7 +6,8 @@
 
 * history/timeline/publicy.forcrowd.org/coni2k/ted - articles - library - movies - exercises - destinations -> these are element? so we can a key on element? key on every level, item, field, cell?
 
-* timesheet? bookkeeping?
+* needsparade.forcrowd.org
+timesheet? bookkeeping?
 democracy.forcrowd.org
 answers.forcrowd.org
 projects/ideas.forcrowd.org
@@ -48,3 +49,24 @@ http://trycolors.com/game/
 * Use npm?
 * Replace sky forms, since it doesn't have open source license?
 http://codecanyon.net/item/sky-forms-pro/5414510
+
+---
+
+*Missions*
+
+Second mission - resolve conflicts
+
+git remote add upstream https://github.com/forcrowd/backbone.git master
+
+update first mission
+
+before pull request:
+git pull --rebase upstream master?
+resolve conflicts?
+
+after pull request:
+git pull upstream master
+git reset --hard upstream master?
+OR
+git fetch origin 
+git reset --hard origin/master
