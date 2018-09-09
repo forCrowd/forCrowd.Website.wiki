@@ -1,5 +1,25 @@
 [[_Internal]]
 
+* wealth
+npm updates
+create a new user for wealth and move elements as projects! (same for GlobalGoals?)
+
+* asp.net core - signalr
+
+* breeze?
+
+* new missions? 5 missions: html, ui (new project), git (resolve conf), api (update), db (delete)
+
++++
+
+BreezeJS Improvement
+
+* 404 case?
+* Error is not an object?
+* Libraries folder changes?
+
++++
+
 * history of you - history.forcrowd.org/coni2k/ted
 
 * TedTalksDB https://www.ted.com/talks/quick-list?page=1
