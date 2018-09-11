@@ -6,7 +6,24 @@ create a new user for wealth and move elements as projects! (same for GlobalGoal
 
 * asp.net core - signalr
 
-* breeze?
+* BREEZE!
+
+latest:
+use breeze.debug.js, instead of "base" - then no need
+//import "breeze-client/breeze.dataService.odata";
+//import "breeze-client/breeze.modelLibrary.backingStore";
+//import "breeze-client/breeze.uriBuilder.odata";
+
+only diff is this:
+//var window = global.window;
+
+create a demo app and report this situation!
+
+Problem II: only breeze.debug.js can be used, base is not possible, since .json file main: directly points debug.js file
+
++++
+
+* vs code integration?
 
 * new missions? 5 missions: html, ui (new project), git (resolve conf), api (update), db (delete)
 
