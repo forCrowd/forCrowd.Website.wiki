@@ -1,53 +1,16 @@
 [[_Internal]]
 
 * wealth
-npm updates
-create a new user for wealth and move elements as projects! (same for GlobalGoals?)
 
 * asp.net core - signalr
-
-* BREEZE!
-
-continue with this:
-https://github.com/forCrowd/Labs-AngularCLI-BreezeJS/tree/dev
-
-complete readme
-add links
-https://stackoverflow.com/questions/43714062/adding-breezejs-functionality-to-angular-4-project/44031665#44031665
-https://github.com/Breeze/breeze.js/issues/185
-
-create a pull request?
-
-+++
-
-latest:
-use breeze.debug.js, instead of "base" - then no need
-//import "breeze-client/breeze.dataService.odata";
-//import "breeze-client/breeze.modelLibrary.backingStore";
-//import "breeze-client/breeze.uriBuilder.odata";
-
-only diff is this:
-//var window = global.window;
-
-create a demo app and report this situation!
-
-Problem II: only breeze.debug.js can be used, base is not possible, since .json file main: directly points debug.js file
-
-+++
 
 * vs code integration?
 
 * new missions? 5 missions: html, ui (new project), git (resolve conf), api (update), db (delete)
 
-+++
+---
 
-BreezeJS Improvement
-
-* 404 case?
-* Error is not an object?
-* Libraries folder changes?
-
-+++
+*Projects*
 
 * history of you - history.forcrowd.org/coni2k/ted
 
@@ -98,6 +61,13 @@ http://trycolors.com/game/
 * Use npm?
 * Replace sky forms, since it doesn't have open source license?
 http://codecanyon.net/item/sky-forms-pro/5414510
+
+---
+
+*BreezeJS*
+
+* Error is not an object?
+* breeze.debug.js is the default, how to easily use breeze.base.debug.js
 
 ---
 
