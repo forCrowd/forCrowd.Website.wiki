@@ -8,6 +8,18 @@ create a new user for wealth and move elements as projects! (same for GlobalGoal
 
 * BREEZE!
 
+continue with this:
+https://github.com/forCrowd/Labs-AngularCLI-BreezeJS/tree/dev
+
+complete readme
+add links
+https://stackoverflow.com/questions/43714062/adding-breezejs-functionality-to-angular-4-project/44031665#44031665
+https://github.com/Breeze/breeze.js/issues/185
+
+create a pull request?
+
++++
+
 latest:
 use breeze.debug.js, instead of "base" - then no need
 //import "breeze-client/breeze.dataService.odata";
