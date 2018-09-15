@@ -1,7 +1,5 @@
 [[_Internal]]
 
-* wealth
-
 * asp.net core - signalr
 
 * vs code integration?
