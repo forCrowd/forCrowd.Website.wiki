@@ -1,5 +1,17 @@
 [[_Internal]]
 
+wealth
+port 4201
+editorconfig
+rxjs-extensions.ts
+breeze-client
+app-http.service.ts
+
+dev contains onur version + fixes - pushed
+but onur is gonna create a new pr + fixes
+
++++
+
 * asp.net core - signalr
 
 * vs code integration?
