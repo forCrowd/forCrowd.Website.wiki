@@ -1,14 +1,13 @@
 [[_Internal]]
 
-wealth
-port 4201
-editorconfig
-rxjs-extensions.ts
-breeze-client
-app-http.service.ts
+Wealth - Backbone comparison
 
-dev contains onur version + fixes - pushed
-but onur is gonna create a new pr + fixes
+\core\auth.service.ts
+\core\core.module
+\core\project.service.ts
+\core\entities\entity-base.ts
+\core\entities\user-claim.ts
+\core\entities\user-login.ts
 
 +++
 
